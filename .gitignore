@@ -1,0 +1,19 @@
+# Godot / Summer Engine caches
+.godot/
+.summer/
+*.import
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Runtime / local data
+leaderboard.json
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
